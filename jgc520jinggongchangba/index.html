@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jgc520精工厂_精密加工定制_非标零件加工厂</title>
+<meta name="description" content="jgc520精工厂专注精密零件加工与非标定制，提供CNC加工、精密车削、钣金及表面处理一站式服务，小批量快速打样，交期稳定，欢迎来图来样咨询。">
+<meta name="keywords" content="jgc520精工厂,精密加工,非标零件加工,CNC加工,精密车削">
+<meta name="author" content="jgc520精工厂">
+<link rel="canonical" href="https://www.jgc520.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="jgc520精工厂_精密加工定制_非标零件加工厂">
+<meta property="og:description" content="jgc520精工厂提供CNC加工、精密车削、钣金及表面处理一站式服务，支持小批量打样与批量交付。">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0f3d8a;
+  --brand-soft:#e8f0fe;
+  --accent:#f2994a;
+  --ink:#1a2233;
+  --ink-2:#41506b;
+  --line:#dfe6f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,40,90,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f9bff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,235,.32);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:1rem;padding:.45rem .9rem;border-radius:10px;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,153,74,.18),transparent 55%),
+    linear-gradient(160deg,#0f3d8a 0%,#1f6feb 62%,#3b87f5 100%);
+  color:#fff;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;height:280px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);margin-bottom:.5rem;letter-spacing:.5px}
+.hero h1 span{color:#ffd9a8}
+.hero p{font-size:clamp(.95rem,1.6vw,1.1rem);color:#e8f0ff;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.4rem;border-radius:11px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:#ffb457;color:#3a2600;box-shadow:0 8px 20px rgba(255,180,87,.35)}
+.btn-primary:hover{background:#ffc378}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:20px;
+  padding:1.2rem;box-shadow:0 18px 40px rgba(0,20,60,.28);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-visual figcaption{font-size:.82rem;color:#d9e6ff;margin-top:.6rem;text-align:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:#ffd9a8}
+.stat span{font-size:.82rem;color:#d6e4ff}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head .tag{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:1.5px}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin-top:.3rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* services grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);border-color:#bcd2f7;box-shadow:0 16px 34px rgba(20,40,90,.14)}
+.card:focus-within{border-color:var(--brand)}
+.card h3{font-size:1.12rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0 0}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:.9rem;
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;
+  cursor:pointer;font-size:.9rem;transition:all .18s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-bar button[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 14px rgba(31,111,235,.28)}
+.filter-bar input[type=search]{
+  margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:200px;color:var(--ink);background:#fff;
+}
+.filter-bar input[type=search]:focus{outline:2px solid var(--brand);outline-offset:1px}
+.no-result{color:var(--ink-2);padding:1rem 0;display:none}
+
+/* product cards */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.prod{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.prod:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(20,40,90,.13)}
+.prod img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.prod:hover img{transform:scale(1.05)}
+.prod-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.prod-body h3{font-size:1.05rem;margin:0}
+.prod-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.meta{font-size:.8rem;color:#7d8aa3;margin-top:auto}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;
+  padding:.1rem .6rem;border-radius:999px;font-weight:600;margin-right:.4rem;
+}
+.prod-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;flex-wrap:wrap}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.85rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like[aria-pressed="true"]{background:#ffe9ec;border-color:#f5a4ae;color:#b3243a}
+.fav{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .7rem;font-size:.85rem;cursor:pointer;
+  color:var(--ink-2);transition:all .18s;
+}
+.fav:hover{border-color:var(--accent);color:#a85c10}
+.fav[aria-pressed="true"]{background:#fff2e0;border-color:#f0b673;color:#a85c10}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{font-size:1rem;margin-top:.6rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* about / content */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.prose p{color:var(--ink-2);margin:0 0 1rem}
+.prose strong{color:var(--ink)}
+.bullets{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.bullets li{padding-left:1.6rem;position:relative;color:var(--ink-2);font-size:.95rem}
+.bullets li::before{content:"◆";position:absolute;left:0;color:var(--brand);font-size:.75rem;top:.35rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,box-shadow .2s}
+.news:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(20,40,90,.13)}
+.news time{font-size:.8rem;color:var(--brand);font-weight:600}
+.news h3{font-size:1.02rem;margin:0}
+.news p{font-size:.9rem;color:var(--ink-2);margin:0}
+.news .more{font-size:.86rem;font-weight:600;margin-top:auto;background:none;border:none;padding:0;color:var(--brand);cursor:pointer;text-align:left}
+.news .more:hover{text-decoration:underline}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button:hover{background:var(--brand-soft)}
+.faq-item button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-item button span.arrow{color:var(--brand);transition:transform .2s;flex:0 0 auto}
+.faq-item[open]{border-color:#bcd2f7}
+.faq-item .answer{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item[open] button span.arrow{transform:rotate(180deg)}
+
+/* contact */
+.contact-wrap{background:linear-gradient(160deg,#0f3d8a,#1f6feb);border-radius:20px;color:#fff;padding:2.6rem;box-shadow:0 20px 44px rgba(15,61,138,.28)}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.contact-wrap h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin-bottom:.4rem}
+.contact-wrap p{color:#dbe7ff;margin:0 0 1.2rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.94rem;color:#eaf1ff}
+.contact-list b{color:#ffd9a8}
+.contact-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+
+/* footer */
+.site-footer{background:#0d2a56;color:#c5d6f2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#c5d6f2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9fb6da;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12294d;color:#fff;
+  padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;box-shadow:0 10px 26px rgba(10,25,60,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 22px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3,.prod-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;padding:.5rem 0 .2rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .hero{padding:2.6rem 0 2.4rem}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem}
+  .grid-3,.prod-grid,.news-grid,.steps{grid-template-columns:1fr}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .contact-wrap{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .filter-bar input[type=search]{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="jgc520精工厂首页">
+      <span class="logo-mark" aria-hidden="true">JGC</span>jgc520精工厂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#services">加工能力</a>
+      <a href="#products">加工品类</a>
+      <a href="#process">合作流程</a>
+      <a href="#about">关于工厂</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">精密加工 · 非标定制 · 小批量打样</span>
+          <h1>jgc520精工厂：把一张图纸，做成<span>可量产的精密零件</span></h1>
+          <p>jgc520精工厂专注精密零件加工与CNC非标定制，覆盖铝、不锈钢、铜、工程塑料等多种材料，支持单件打样到批次交付。工艺可追溯、尺寸有保障，交期写在合同里，让每一次开模与加工都心里有数。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">获取加工报价</a>
+            <a class="btn btn-ghost" href="#products">查看加工品类</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=80" alt="jgc520精工厂车间内的CNC精密加工设备正在加工金属零件">
+          <figcaption>车间实拍 · CNC加工与精密车削区域</figcaption>
+        </figure>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>±0.01mm</b><span>常规加工尺寸公差</span></div>
+        <div class="stat"><b>24h</b><span>图纸响应与报价反馈</span></div>
+        <div class="stat"><b>1件起</b><span>小批量打样同样承接</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">CORE CAPABILITY</div>
+        <h2>加工能力：从精密车削到表面处理的一站式配套</h2>
+        <p>jgc520精工厂以多轴设备与独立检测手段为核心，围绕非标零件加工的真实需求组织产能，避免多工序来回外发造成的时间损耗。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">CNC</div>
+          <h3>CNC三轴与四轴加工</h3>
+          <p>适用于箱体、支架、治具、连接件等结构件加工，支持铝合金、不锈钢、碳钢与工程塑料。编程与调机由同一班组负责，改图修改能快速同步到机台，减少反复装夹带来的误差累积。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">车</div>
+          <h3>精密车削与轴类加工</h3>
+          <p>针对轴、销、套筒、接头类回转体零件，采用精密车床配合自动送料，兼顾小批量灵活性与长周期批量稳定性。细长件的圆度与同轴度在设定范围内逐批抽检。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">钣</div>
+          <h3>钣金下料与折弯</h3>
+          <p>机箱外壳、安装板、防护罩等板材结构件，激光下料加数控折弯，孔位与折弯尺寸按图纸控制。适合与机加工件同批次配套，减少装配现场的二次修配。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">表</div>
+          <h3>表面处理配套</h3>
+          <p>阳极氧化、喷砂、拉丝、镀锌、喷涂、钝化等常见工艺均可衔接，处理前确认材质与工艺可行性，处理后核对色差与膜厚，确保零件在外观与耐蚀性上满足装配要求。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">检</div>
+          <h3>独立检测与报告</h3>
+          <p>配备二次元影像测量、高度计、千分尺与粗糙度仪，关键尺寸逐件或按批抽检。可按需提供尺寸检测记录与材质证明，方便客户在验收与来料审核环节留档。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">修</div>
+          <h3>装配与返修支持</h3>
+          <p>提供简单组件预装、配打销孔、螺纹修复与尺寸返修服务。图纸存在干涉或公差冲突时，会先给出可执行的修改建议，再决定加工方案，避免样件做出来却装不上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">PRODUCT CATEGORIES</div>
+        <h2>加工品类：按材料与用途筛选你需要的零件</h2>
+        <p>下方展示的是 jgc520精工厂常见承接品类，支持标签筛选与关键词搜索。可以按加工类型快速定位，也可以直接输入材料或用途查找。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="加工品类筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="cnc" aria-pressed="false">CNC加工</button>
+        <button type="button" data-filter="turning" aria-pressed="false">精密车削</button>
+        <button type="button" data-filter="sheet" aria-pressed="false">钣金件</button>
+        <button type="button" data-filter="design" aria-pressed="false">结构设计</button>
+        <label for="prodSearch" class="skip-link">搜索加工品类</label>
+        <input id="prodSearch" type="search" placeholder="搜索材料或用途，如铝、支架">
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+        <article class="prod" data-cat="cnc" data-key="铝合金 外壳 结构件 cnc">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=80" alt="jgc520精工厂加工的铝合金CNC电子设备外壳零件">
+          <div class="prod-body">
+            <h3><span class="badge">CNC</span>铝合金外壳结构件</h3>
+            <p>6061/7075铝合金外壳、面板与散热件，支持铣腔、攻牙、孔阵列加工，适合电子设备与仪器仪表配套。</p>
+            <div class="meta">材料：铝合金 · 典型公差：±0.02mm</div>
+            <div class="prod-foot">
+              <button class="like" type="button" aria-pressed="false" data-count="86">👍 <span>86</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="turning" data-key="不锈钢 轴 精密车削 接头">
+          <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=80" alt="jgc520精工厂精密车削加工的不锈钢轴类零件与接头">
+          <div class="prod-body">
+            <h3><span class="badge">车削</span>不锈钢轴类与接头</h3>
+            <p>阶梯轴、套筒、快插接头等回转体零件，注重同轴度与表面粗糙度，适用于自动化机构与传动部件。</p>
+            <div class="meta">材料：304/316不锈钢 · 典型公差：±0.01mm</div>
+            <div class="prod-foot">
+              <button class="like" type="button" aria-pressed="false" data-count="64">👍 <span>64</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="sheet" data-key="钣金 机箱 折弯 防护罩">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" alt="jgc520精工厂钣金加工的机箱外壳与数控折弯件">
+          <div class="prod-body">
+            <h3><span class="badge">钣金</span>机箱与防护罩</h3>
+            <p>激光下料、数控折弯、焊接打磨一体完成，孔位与折弯角度按图示控制，适合设备外罩与安装托盘。</p>
+            <div class="meta">材料：冷轧板/铝板 · 板厚 1.0–6.0mm</div>
+            <div class="prod-foot">
+              <button class="like" type="button" aria-pressed="false" data-count="52">👍 <span>52</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="cnc" data-key="铜 电极 治具 cnc 加工">
+          <img src="https://images.unsplash.com/photo-1590959651373-a3db0f38a961?auto=format&fit=crop&w=700&q=80" alt="jgc520精工厂加工的紫铜电极与精密治具零件">
+          <div class="prod-body">
+            <h3><span class="badge">CNC</span>紫铜电极与治具</h3>
+            <p>紫铜、黄铜电极及定位治具加工，适合放电加工配套与产线工装，注重基准面精度与螺纹可靠性。</p>
+            <div class="meta">材料：紫铜/黄铜 · 支持小批量</div>
+            <div class="prod-foot">
+              <button class="like" type="button" aria-pressed="false" data-count="47">👍 <span>47</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="turning" data-key="工程塑料 POM 绝缘件 车削">
+          <img src="https://images.unsplash.com/photo-1516110833967-0b5716ca1387?auto=format&fit=crop&w=700&q=80" alt="jgc520精工厂车削加工的POM工程塑料绝缘件">
+          <div class="prod-body">
+            <h3><span class="badge">车削</span>工程塑料绝缘件</h3>
+            <p>POM、尼龙、PTFE等工程塑料定制件，用于绝缘、耐磨与滑动部位，切断与钻孔时控制毛刺与变形。</p>
+            <div class="meta">材料：POM/尼龙/PTFE · 支持来图</div>
+            <div class="prod-foot">
+              <button class="like" type="button" aria-pressed="false" data-count="38">👍 <span>38</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="design" data-key="结构设计 图纸优化 非标定制">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=80" alt="jgc520精工厂工程师进行非标零件结构设计与图纸评审">
+          <div class="prod-body">
+            <h3><span class="badge">设计</span>图纸优化与可加工性评审</h3>
+            <p>针对尚无完整图纸的定制想法，提供三维建模、公差建议与工艺路线评估，先确认能加工，再进入报价。</p>
+            <div class="meta">服务：三维建模 · 工艺评审 · 报价</div>
+            <div class="prod-foot">
+              <button class="like" type="button" aria-pressed="false" data-count="71">👍 <span>71</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的加工品类，可换一个关键词，或直接联系我们说明需求。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">WORKFLOW</div>
+        <h2>合作流程：四步把需求推进到交付</h2>
+        <p>jgc520精工厂把沟通、报价、加工与验收拆成清晰节点，每个节点都有明确的确认内容，减少来回扯皮。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求与图纸确认</h3>
+          <p>提供三维模型或二维图纸，注明材料、数量、关键公差与表面要求。信息不全时，工程师会主动列出待确认清单。</p>
+        </div>
+        <div class="step">
+          <h3>工艺评审与报价</h3>
+          <p>评估加工路线、夹具需求与交期，给出单价与批次说明。图纸存在干涉或过严公差时，同步提供修改建议。</p>
+        </div>
+        <div class="step">
+          <h3>打样与首件确认</h3>
+          <p>先完成首件并做尺寸检测，确认关键尺寸与外观后再进入批量，避免批量返工造成双方损失。</p>
+        </div>
+        <div class="step">
+          <h3>批量生产与交付</h3>
+          <p>按约定抽检比例执行过程检验，成品清点、防护包装后按期发运，并提供必要的检测记录与材质证明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">ABOUT THE FACTORY</div>
+        <h2>关于jgc520精工厂：只把精密度落到每一件零件上</h2>
+      </div>
+      <div class="about-grid">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80" alt="jgc520精工厂质检人员使用测量仪器对精密零件进行尺寸检测">
+        <div class="prose">
+          <p>jgc520精工厂是一家以非标零件加工与精密加工定制为主的加工型团队。我们不做泛泛的代工，而是围绕“图纸能落地、尺寸能达标、交期能兑现”这三件事，把设备、工艺与检测串成一条完整链路。</p>
+          <p>团队长期服务自动化设备、电子仪器、新能源结构件与实验室装备等方向的客户。这类需求的共同点是品种多、批量不大、改图频繁，因此我们把<strong>快速调机、柔性排产和首件确认</strong>作为日常运转的重点，而不是单纯追求单台设备的极限产能。</p>
+          <p>在材料方面，jgc520精工厂常备铝合金、不锈钢、碳钢、铜材与常见工程塑料的常用规格，结合来料检验与材质证明，降低材料牌号用错的风险。在工艺方面，凡是外观件与装配关键件，都会在报价阶段提示可行性与成本区间，帮助客户在精度和预算之间取得平衡。</p>
+          <ul class="bullets">
+            <li>独立编程与调机班组，改图响应快，小批量也能稳定排产</li>
+            <li>关键尺寸逐件或重点抽检，检测记录可随货提供</li>
+            <li>支持一件起打样，先验证装配，再决定批量投入</li>
+            <li>表面处理与热处理按需衔接，减少多供应商沟通成本</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">INSIGHTS</div>
+        <h2>行业动态与加工笔记</h2>
+        <p>围绕精密加工、非标定制与打样实践，整理一些可参考的做法与经验。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>小批量打样为什么更该先做首件确认</h3>
+          <p>非标零件改图频繁，首件确认能提前暴露干涉、螺纹深度与公差冲突问题。相比直接批量投产，先确认首件的返工成本往往低得多。</p>
+          <button class="more" type="button" data-msg="已复制资讯链接：小批量打样首件确认">复制资讯链接</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-02">2026-11-02</time>
+          <h3>铝合金零件阳极氧化的常见色差来源</h3>
+          <p>牌号差异、脱脂不彻底与氧化时间波动都会影响最终色泽。外观件建议在打样阶段同时确认材质批次与处理样板，再进入批量。</p>
+          <button class="more" type="button" data-msg="已复制资讯链接：阳极氧化色差">复制资讯链接</button>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-20">2026-10-20</time>
+          <h3>图纸标注习惯对加工报价的影响</h3>
+          <p>基准是否统一、公差是否合理、表面粗糙度是否逐面标注，都会直接影响报价与工艺路线。信息清晰的图纸通常还能缩短报价周期。</p>
+          <button class="more" type="button" data-msg="已复制资讯链接：图纸标注与报价">复制资讯链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="tag">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于打样、材料、公差与交期的高频问题，先在这里找到答案。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary><button type="button">一件也能加工吗？最小起订量是多少？</button></summary>
+          <div class="answer">jgc520精工厂支持一件起打样。非标零件在数量较少时，单价会包含调机与装夹成本；批量增加后单价会相应下降。建议先确认首件，再按装配验证结果决定批量规模。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button">常规能达到什么加工精度？</button></summary>
+          <div class="answer">常规结构件按图纸控制在 ±0.02mm 左右，精密车削与关键配合面可按 ±0.01mm 组织加工。更高的要求需要结合材料、结构与检测方式评估，报价阶段会明确说明可行范围。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button">没有完整图纸，只有一个想法可以吗？</button></summary>
+          <div class="answer">可以。可提供实物样品、草图或文字说明，由工程师协助完成三维建模与可加工性评审。确认结构与公差后，再进入正式报价与打样。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button">单价怎么计算？为什么同样的零件报价不一样？</button></summary>
+          <div class="answer">加工单价主要由材料、工时、装夹次数、公差要求、表面处理与数量共同决定。同样的外观件，若关键尺寸公差收紧或增加检测要求，成本会上升。报价单会尽量列出影响因素，便于比对。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button">交期一般多久？加急可以安排吗？</button></summary>
+          <div class="answer">常规打样按图纸复杂度与排产情况确定，一般在确认图面与材料后即可给出交期。批量件按数量和工艺路线另计。确有紧急需求可在沟通时说明，我们会评估插单可行性并给出明确答复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-grid">
+          <div>
+            <h2>把你的图纸发过来，jgc520精工厂给你一个可执行的方案</h2>
+            <p>告诉我们材料、数量、关键尺寸与交期，我们会先给出工艺判断，再给出报价区间。发送图纸时建议同时说明使用场景，方便评估表面处理与检测要求。</p>
+            <div class="contact-actions">
+              <button class="btn btn-primary" type="button" id="copyContact">复制联系方式</button>
+              <a class="btn btn-ghost" href="#products">先看看加工品类</a>
+            </div>
+          </div>
+          <ul class="contact-list">
+            <li><b>服务内容：</b>CNC加工、精密车削、钣金件、非标定制</li>
+            <li><b>响应时间：</b>工作时间内图纸响应一般不超过 24 小时</li>
+            <li><b>承接方式：</b>来图加工、来样仿制、结构优化后再加工</li>
+            <li><b>联系方式：</b>400-520-0520（示例号码，实际以官网公示为准）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>jgc520精工厂</h4>
+        <p style="font-size:.9rem;margin:0">专注精密零件加工与非标零件加工定制，提供CNC加工、精密车削、钣金与表面处理配套服务，支持小批量打样与稳定交付。</p>
+      </div>
+      <div>
+        <h4>加工能力</h4>
+        <ul>
+          <li><a href="#services">CNC三轴与四轴加工</a></li>
+          <li><a href="#services">精密车削与轴类加工</a></li>
+          <li><a href="#services">钣金下料与折弯</a></li>
+          <li><a href="#services">表面处理配套</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#products">加工品类</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#about">关于工厂</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#contact">获取加工报价</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 jgc520精工厂 · 精密加工与非标定制</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.jgc520.com/#organization",
+      "name": "jgc520精工厂",
+      "alternateName": "jgc520精密加工厂",
+      "description": "jgc520精工厂专注精密零件加工与非标零件加工，提供CNC加工、精密车削、钣金及表面处理配套服务。",
+      "url": "https://www.jgc520.com/",
+      "areaServed": "CN",
+      "knowsAbout": ["精密加工","非标零件加工","CNC加工","精密车削"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jgc520.com/#website",
+      "url": "https://www.jgc520.com/",
+      "name": "jgc520精工厂",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "https://www.jgc520.com/#organization"},
+      "dateModified": "2026-12-03"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 品类筛选与搜索
+  var filterBtns = document.querySelectorAll('.filter-bar button[data-filter]');
+  var searchInput = document.getElementById('prodSearch');
+  var prods = Array.prototype.slice.call(document.querySelectorAll('#prodGrid .prod'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    prods.forEach(function(p){
+      var catOk = (currentFilter === 'all') || (p.dataset.cat === currentFilter);
+      var keyOk = !kw || (p.dataset.key.toLowerCase().indexOf(kw) !== -1);
+      var show = catOk && keyOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var span = btn.querySelector('span');
+      var count = parseInt(btn.dataset.count, 10);
+      if(pressed){
+        count--;
+        btn.setAttribute('aria-pressed','false');
+        btn.dataset.count = count;
+      } else {
+        count++;
+        btn.setAttribute('aria-pressed','true');
+        btn.dataset.count = count;
+        showToast('已点赞，感谢支持');
+      }
+      span.textContent = count;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // 资讯复制链接
+  document.querySelectorAll('.news .more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast(btn.dataset.msg || '已复制链接');
+    });
+  });
+
+  // 联系方式复制
+  var copyBtn = document.getElementById('copyContact');
+  copyBtn.addEventListener('click', function(){
+    var text = 'jgc520精工厂 精密加工与非标定制 400-520-0520';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('联系方式已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动记录：400-520-0520');
+      });
+    } else {
+      showToast('请手动记录：400-520-0520');
+    }
+  });
+
+  // FAQ 展开折叠：details 自带行为，补充箭头旋转与无障碍标题
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    if(!btn) return;
+    if(!btn.querySelector('.arrow')){
+      var arrow = document.createElement('span');
+      arrow.className = 'arrow';
+      arrow.setAttribute('aria-hidden','true');
+      arrow.textContent = '▾';
+      btn.appendChild(arrow);
+    }
+    btn.addEventListener('click', function(){
+      if(item.hasAttribute('open')){ item.removeAttribute('open'); }
+      else { item.setAttribute('open',''); }
+      item.querySelector('button').setAttribute('aria-expanded', item.hasAttribute('open') ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
